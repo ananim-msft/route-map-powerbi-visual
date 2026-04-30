@@ -1,0 +1,147 @@
+{
+    "dataRoles": [
+        {
+            "name": "routeId",
+            "displayName": "Route ID",
+            "description": "Identifier for each route",
+            "kind": "Grouping"
+        },
+        {
+            "name": "latitude",
+            "displayName": "Latitude",
+            "description": "Latitude coordinate",
+            "kind": "Grouping"
+        },
+        {
+            "name": "longitude",
+            "displayName": "Longitude",
+            "description": "Longitude coordinate",
+            "kind": "Grouping"
+        },
+        {
+            "name": "sequence",
+            "displayName": "Point Sequence",
+            "description": "Order of points along the route",
+            "kind": "Grouping"
+        },
+        {
+            "name": "bearing",
+            "displayName": "Direction Bearing",
+            "description": "Bearing in degrees 0-360 (optional; computed if absent)",
+            "kind": "Grouping"
+        },
+        {
+            "name": "city",
+            "displayName": "City",
+            "description": "City / location name for this waypoint",
+            "kind": "Grouping"
+        },
+        {
+            "name": "status",
+            "displayName": "Status",
+            "description": "Shipment status at this point (e.g. In Transit, Delayed, Arrived)",
+            "kind": "Grouping"
+        },
+        {
+            "name": "timestamp",
+            "displayName": "Timestamp",
+            "description": "Date/time the shipment reached this point",
+            "kind": "Grouping"
+        }
+    ],
+    "dataViewMappings": [
+        {
+            "table": {
+                "rows": {
+                    "select": [
+                        { "for": { "in": "routeId" } },
+                        { "for": { "in": "latitude" } },
+                        { "for": { "in": "longitude" } },
+                        { "for": { "in": "sequence" } },
+                        { "for": { "in": "bearing" } },
+                        { "for": { "in": "city" } },
+                        { "for": { "in": "status" } },
+                        { "for": { "in": "timestamp" } }
+                    ],
+                    "dataReductionAlgorithm": {
+                        "window": { "count": 30000 }
+                    }
+                }
+            }
+        }
+    ],
+    "objects": {
+        "routeSettings": {
+            "displayName": "Route Lines",
+            "properties": {
+                "lineColor": {
+                    "displayName": "Line Color",
+                    "description": "Leave default to auto-color each route uniquely",
+                    "type": { "fill": { "solid": { "color": true } } }
+                },
+                "lineWidth": {
+                    "displayName": "Line Width",
+                    "type": { "numeric": true }
+                },
+                "lineOpacity": {
+                    "displayName": "Line Opacity",
+                    "type": { "numeric": true }
+                },
+                "showOriginDest": {
+                    "displayName": "Show Origin / Destination",
+                    "type": { "bool": true }
+                },
+                "showWaypoints": {
+                    "displayName": "Show All Waypoints",
+                    "type": { "bool": true }
+                }
+            }
+        },
+        "arrowSettings": {
+            "displayName": "Arrows",
+            "properties": {
+                "showArrows": {
+                    "displayName": "Show Arrows",
+                    "type": { "bool": true }
+                },
+                "arrowColor": {
+                    "displayName": "Arrow Color",
+                    "description": "Leave default to match route color",
+                    "type": { "fill": { "solid": { "color": true } } }
+                },
+                "arrowSize": {
+                    "displayName": "Arrow Size",
+                    "type": { "numeric": true }
+                },
+                "arrowEveryNPoints": {
+                    "displayName": "Arrow Every N Points",
+                    "type": { "numeric": true }
+                }
+            }
+        },
+        "mapSettings": {
+            "displayName": "Map",
+            "properties": {
+                "azureMapsKey": {
+                    "displayName": "Azure Maps Subscription Key",
+                    "description": "Enter your Azure Maps primary key to show the basemap",
+                    "type": { "text": true }
+                }
+            }
+        }
+    },
+    "supportsHighlight": true,
+    "tooltips": {
+        "supportedTypes": { "default": true, "canvas": true },
+        "roles": ["routeId", "latitude", "longitude", "sequence", "bearing", "city", "status", "timestamp"]
+    },
+    "privileges": [
+        {
+            "name": "WebAccess",
+            "essential": true,
+            "parameters": [
+                "https://atlas.microsoft.com"
+            ]
+        }
+    ]
+}

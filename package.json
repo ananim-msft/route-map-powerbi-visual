@@ -1,0 +1,16 @@
+{
+    "name": "route-map-visual",
+    "version": "1.0.0",
+    "description": "Power BI custom visual for rendering route maps with directional arrows",
+    "main": "src/visual.ts",
+    "scripts": {
+        "start": "pbiviz start",
+        "package": "pbiviz package",
+        "pbiviz": "pbiviz"
+    },
+    "devDependencies": {
+        "powerbi-visuals-api": "~5.3.0",
+        "powerbi-visuals-tools": "~5.4.0",
+        "typescript": "~5.3.0"
+    }
+}

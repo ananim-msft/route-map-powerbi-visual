@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/**
+!dist/
+!dist/*.pbiviz
+.tmp/
+
+# Packaged visuals
+*.pbiviz
+!dist/*.pbiviz
+
+# Webpack stats
+webpack.statistics.*.html
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
+*.swp

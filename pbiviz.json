@@ -1,0 +1,22 @@
+{
+    "visual": {
+        "name": "RouteMapVisual",
+        "displayName": "Route Map Visual",
+        "guid": "routeMapVisual2026A13",
+        "visualClassName": "Visual",
+        "version": "4.0.0.0",
+        "description": "Power BI route map visual with directional arrows and waypoint status indicators",
+        "supportUrl": "https://example.com",
+        "gitHubUrl": ""
+    },
+    "apiVersion": "5.3.0",
+    "author": {
+        "name": "Ananya Nimbalkar",
+        "email": "animbalkar@microsoft.com"
+    },
+    "assets": {
+        "icon": "assets/icon.png"
+    },
+    "style": "style/visual.less",
+    "capabilities": "capabilities.json"
+}
