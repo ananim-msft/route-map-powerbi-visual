@@ -1,0 +1,30 @@
+﻿RouteID,PointSequence,Latitude,Longitude,DirectionBearing,City,Status,Timestamp
+R1,1,33.748995,-84.387982,30,Atlanta GA,Departed,4/10/2026 8:00 AM
+R1,2,33.915,-84.339,28,Doraville GA,In Transit,4/10/2026 8:25 AM
+R1,3,34.075,-84.282,35,Buford GA,In Transit,4/10/2026 8:50 AM
+R1,4,34.210389,-84.140198,42,Gainesville GA,In Transit,4/10/2026 9:20 AM
+R1,5,34.48,-83.98,50,Cornelia GA,In Transit,4/10/2026 9:55 AM
+R1,6,34.72,-83.52,55,Toccoa GA,In Transit,4/10/2026 10:30 AM
+R1,7,34.77,-83.17,72,Lavonia GA,In Transit,4/10/2026 11:00 AM
+R1,8,34.84,-82.85,68,Anderson SC,In Transit,4/10/2026 11:30 AM
+R1,9,34.85,-82.40,78,Greenville SC,In Transit,4/10/2026 12:10 PM
+R1,10,34.95,-82.01,80,Spartanburg SC,In Transit,4/10/2026 12:50 PM
+R1,11,35.07,-81.67,75,Gaffney SC,In Transit,4/10/2026 1:15 PM
+R1,12,35.13,-81.33,82,Kings Mountain NC,In Transit,4/10/2026 1:40 PM
+R1,13,35.18,-81.07,85,Gastonia NC,In Transit,4/10/2026 2:00 PM
+R1,14,35.227085,-80.843124,90,Charlotte NC,Arrived,4/10/2026 2:30 PM
+R2,1,32.776475,-79.931051,315,Charleston SC,Departed,4/10/2026 6:00 AM
+R2,2,32.90,-80.04,318,Summerville SC,In Transit,4/10/2026 6:25 AM
+R2,3,33.17,-80.36,322,Orangeburg SC,In Transit,4/10/2026 7:00 AM
+R2,4,33.50,-81.02,330,Columbia SC,In Transit,4/10/2026 7:50 AM
+R2,5,33.83,-81.30,340,Newberry SC,In Transit,4/10/2026 8:25 AM
+R2,6,34.18,-81.68,345,Spartanburg SC,In Transit,4/10/2026 9:05 AM
+R2,7,34.48,-82.10,340,Hendersonville NC,In Transit,4/10/2026 9:45 AM
+R2,8,34.73,-82.55,338,Asheville NC,In Transit,4/10/2026 10:30 AM
+R2,9,35.04,-83.20,325,Waynesville NC,In Transit,4/10/2026 11:10 AM
+R2,10,35.28,-83.60,320,Bryson City NC,Delayed,4/10/2026 11:50 AM
+R2,11,35.40,-84.10,315,Sweetwater TN,Delayed,4/10/2026 12:40 PM
+R2,12,35.60,-84.60,310,Crossville TN,In Transit,4/10/2026 1:30 PM
+R2,13,35.85,-85.30,308,Cookeville TN,In Transit,4/10/2026 2:15 PM
+R2,14,36.00,-85.80,305,Lebanon TN,In Transit,4/10/2026 3:00 PM
+R2,15,36.162664,-86.781602,300,Nashville TN,Arrived,4/10/2026 3:45 PM

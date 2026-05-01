@@ -29,6 +29,8 @@ If you only want to use the visualization, you do not need to run any source cod
 
 The source code is included only for teams who want to enhance behavior, styling, fields, or packaging metadata.
 
+![Route Map Visual in Power BI](docs/images/visual-preview.png)
+
 ## Prerequisites
 
 - Node.js 18+
@@ -45,6 +47,12 @@ assets/
   icon.png
 dist/
   *.pbiviz
+docs/
+  images/
+    visual-preview.png
+    admin-portal-upload.png
+sample-data/
+  route_mock.csv
 src/
   visual.ts
   tiles.ts
@@ -111,16 +119,35 @@ dist/routeMapVisual2026A13.<version>.pbiviz
 
 Use these steps to make the visual available to users as an approved organizational visual.
 
-1. Open the Microsoft Fabric Admin Portal as a Fabric/Power BI administrator.
-2. Go to Tenant settings.
-3. Confirm custom visuals are allowed for your organization.
-4. Open Organizational visuals.
-5. Select Add a custom visual.
-6. Upload the `.pbiviz` package.
-7. Configure visibility/audience based on your governance policy.
-8. Save changes and validate in a test workspace.
+1. Open the [Microsoft Fabric Admin Portal](https://app.fabric.microsoft.com/admin-portal) as a Fabric/Power BI administrator.
+2. In the left sidebar, go to **Organizational visuals**.
+3. Select **Add visual** → **Upload from file**.
+4. In the **Visual Settings** panel that opens, browse to the `.pbiviz` file from `dist/`.
+5. Enter a **Visual name** (the name users will see in the gallery).
+6. Optionally upload an icon and add a description.
+7. Select **Add** to confirm.
+8. The visual becomes available to all users in your tenant immediately.
 
-After approval, report authors can discover and use the visual from the organizational visual gallery.
+![Fabric Admin Portal – Organizational Visual upload dialog](docs/images/admin-portal-upload.png)
+
+> **Note:** If you do not see **Organizational visuals** in the sidebar, your admin account may need the Fabric Administrator role. Also verify that **Power BI visuals** is enabled under **Tenant settings → Integration settings**.
+
+## Sample Data
+
+The file `sample-data/route_mock.csv` contains two example routes (Atlanta → Charlotte and Charleston → Nashville) that demonstrate the expected data structure. Load it into Power BI Desktop as a text/CSV source and map columns to the field wells to see the visual working immediately.
+
+Column layout:
+
+| Column | Maps to field well |
+|---|---|
+| `RouteID` | Route ID |
+| `PointSequence` | Point Sequence |
+| `Latitude` | Latitude |
+| `Longitude` | Longitude |
+| `DirectionBearing` | Direction Bearing |
+| `City` | City |
+| `Status` | Status |
+| `Timestamp` | Timestamp |
 
 ## Data Roles
 
